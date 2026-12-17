@@ -1,10 +1,11 @@
-&lt;!DOCTYPE html&gt;
-&lt;html lang="tr"&gt;
-&lt;head&gt;
-  &lt;meta charset="UTF-8" /&gt;
-  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" /&gt;
-  &lt;title&gt;İlmikAtölye — Mobil Nakış Öğrenme Platformu&lt;/title&gt;
-  &lt;style&gt;
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23b85042'/%3E%3Cpath d='M20 20v24M32 20v24M44 20v24M16 32h32' fill='none' stroke='white' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <title>İlmikAtölye — Mobil Nakış Öğrenme Platformu</title>
+  <style>
     :root {
       --bg: #faf7f2;
       --surface: #ffffff;
@@ -257,7 +258,7 @@
       margin-top: 10px;
     }
 
-    /* Checklist &amp; Materials */
+    /* Checklist & Materials */
     .check-item {
       display: flex;
       align-items: flex-start;
@@ -320,146 +321,146 @@
     }
     .nav-btn.active { color: var(--accent); }
     .nav-icon { font-size: 18px; line-height: 1; }
-  &lt;/style&gt;
-&lt;/head&gt;
-&lt;body&gt;
+  </style>
+</head>
+<body>
 
-&lt;header&gt;
-  &lt;div class="header-top"&gt;
-    &lt;div class="brand"&gt;
-      &lt;div class="logo"&gt;✦&lt;/div&gt;
-      &lt;div&gt;
-        &lt;h1&gt;İlmikAtölye&lt;/h1&gt;
-        &lt;p&gt;Temel Seviye 4 Haftalık Nakış Programı&lt;/p&gt;
-      &lt;/div&gt;
-    &lt;/div&gt;
-    &lt;div class="progress-pill" id="headerProgress"&gt;%0 Tamamlandı&lt;/div&gt;
-  &lt;/div&gt;
-&lt;/header&gt;
+<header>
+  <div class="header-top">
+    <div class="brand">
+      <div class="logo">✦</div>
+      <div>
+        <h1>İlmikAtölye</h1>
+        <p>Temel Seviye 4 Haftalık Nakış Programı</p>
+      </div>
+    </div>
+    <div class="progress-pill" id="headerProgress">%0 Tamamlandı</div>
+  </div>
+</header>
 
-&lt;main&gt;
-  &lt;!-- 1. MÜFREDAT SEKMESİ --&gt;
-  &lt;section id="tab-lessons" class="tab-panel active"&gt;
-    &lt;div class="hero-card"&gt;
-      &lt;span class="badge"&gt;BAŞLANGIÇ PROGRAMI • 4 HAFTA&lt;/span&gt;
-      &lt;h2&gt;Sıfırdan El Nakışı Atölyesi&lt;/h2&gt;
-      &lt;p&gt;Malzeme hazırlığından ilk kasnak panona kadar adım adım uygulamalı dersler.&lt;/p&gt;
-      &lt;div class="bar-wrap"&gt;&lt;div class="bar-fill" id="heroBar"&gt;&lt;/div&gt;&lt;/div&gt;
-    &lt;/div&gt;
+<main>
+  <!-- 1. MÜFREDAT SEKMESİ -->
+  <section id="tab-lessons" class="tab-panel active">
+    <div class="hero-card">
+      <span class="badge">BAŞLANGIÇ PROGRAMI • 4 HAFTA</span>
+      <h2>Sıfırdan El Nakışı Atölyesi</h2>
+      <p>Malzeme hazırlığından ilk kasnak panona kadar adım adım uygulamalı dersler.</p>
+      <div class="bar-wrap"><div class="bar-fill" id="heroBar"></div></div>
+    </div>
 
-    &lt;div class="week-chips" id="weekChips"&gt;&lt;/div&gt;
-    &lt;div id="lessonContainer"&gt;&lt;/div&gt;
-  &lt;/section&gt;
+    <div class="week-chips" id="weekChips"></div>
+    <div id="lessonContainer"></div>
+  </section>
 
-  &lt;!-- 2. İLMİK SİMÜLATÖRÜ SEKMESİ --&gt;
-  &lt;section id="tab-simulator" class="tab-panel"&gt;
-    &lt;div class="card"&gt;
-      &lt;div class="lesson-tag"&gt;İnteraktif Dikiş Stüdyosu&lt;/div&gt;
-      &lt;h2 class="lesson-title"&gt;Adım Adım İlmik Simülatörü&lt;/h2&gt;
-      &lt;p class="lesson-desc"&gt;İğne giriş-çıkış sırasını izle, hızı yavaşlat veya sol el için aynala.&lt;/p&gt;
+  <!-- 2. İLMİK SİMÜLATÖRÜ SEKMESİ -->
+  <section id="tab-simulator" class="tab-panel">
+    <div class="card">
+      <div class="lesson-tag">İnteraktif Dikiş Stüdyosu</div>
+      <h2 class="lesson-title">Adım Adım İlmik Simülatörü</h2>
+      <p class="lesson-desc">İğne giriş-çıkış sırasını izle, hızı yavaşlat veya sol el için aynala.</p>
 
-      &lt;div class="sim-controls"&gt;
-        &lt;select id="stitchSelect" aria-label="Dikiş tekniği seçin"&gt;
-          &lt;option value="running"&gt;Teyel Dikişi (Running Stitch)&lt;/option&gt;
-          &lt;option value="backstitch"&gt;Geri Dikiş (Backstitch)&lt;/option&gt;
-          &lt;option value="stem"&gt;Sap İşi (Stem Stitch)&lt;/option&gt;
-          &lt;option value="chain"&gt;Zincir Dikişi (Chain Stitch)&lt;/option&gt;
-          &lt;option value="french"&gt;Fransız Düğümü (French Knot)&lt;/option&gt;
-          &lt;option value="satin"&gt;Temel Saten Dikişi (Satin Stitch)&lt;/option&gt;
-        &lt;/select&gt;
-        &lt;select id="speedSelect" aria-label="Oynatma hızı"&gt;
-          &lt;option value="1"&gt;Normal Hız (1.0x)&lt;/option&gt;
-          &lt;option value="0.5"&gt;Ağır Çekim (0.5x)&lt;/option&gt;
-        &lt;/select&gt;
-      &lt;/div&gt;
+      <div class="sim-controls">
+        <select id="stitchSelect" aria-label="Dikiş tekniği seçin">
+          <option value="running">Teyel Dikişi (Running Stitch)</option>
+          <option value="backstitch">Geri Dikiş (Backstitch)</option>
+          <option value="stem">Sap İşi (Stem Stitch)</option>
+          <option value="chain">Zincir Dikişi (Chain Stitch)</option>
+          <option value="french">Fransız Düğümü (French Knot)</option>
+          <option value="satin">Temel Saten Dikişi (Satin Stitch)</option>
+        </select>
+        <select id="speedSelect" aria-label="Oynatma hızı">
+          <option value="1">Normal Hız (1.0x)</option>
+          <option value="0.5">Ağır Çekim (0.5x)</option>
+        </select>
+      </div>
 
-      &lt;div class="canvas-box"&gt;
-        &lt;canvas id="stitchCanvas" width="320" height="320"&gt;&lt;/canvas&gt;
-      &lt;/div&gt;
+      <div class="canvas-box">
+        <canvas id="stitchCanvas" width="320" height="320"></canvas>
+      </div>
 
-      &lt;div class="sim-toolbar"&gt;
-        &lt;button class="btn btn-outline" id="prevStepBtn"&gt;◀ Önceki&lt;/button&gt;
-        &lt;button class="btn btn-primary" id="playPauseBtn"&gt;▶ Oynat&lt;/button&gt;
-        &lt;button class="btn btn-outline" id="nextStepBtn"&gt;Sonraki ▶&lt;/button&gt;
-      &lt;/div&gt;
-      &lt;div style="margin-top:8px;"&gt;
-        &lt;button class="btn btn-outline" id="mirrorBtn"&gt;🪞 Solak Modu (Aynala): Kapalı&lt;/button&gt;
-      &lt;/div&gt;
+      <div class="sim-toolbar">
+        <button class="btn btn-outline" id="prevStepBtn">◀ Önceki</button>
+        <button class="btn btn-primary" id="playPauseBtn">▶ Oynat</button>
+        <button class="btn btn-outline" id="nextStepBtn">Sonraki ▶</button>
+      </div>
+      <div style="margin-top:8px;">
+        <button class="btn btn-outline" id="mirrorBtn">🪞 Solak Modu (Aynala): Kapalı</button>
+      </div>
 
-      &lt;div class="sim-tip" id="simInstruction"&gt;&lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/section&gt;
+      <div class="sim-tip" id="simInstruction"></div>
+    </div>
+  </section>
 
-  &lt;!-- 3. MALZEME &amp; İPLİK REHBERİ SEKMESİ --&gt;
-  &lt;section id="tab-materials" class="tab-panel"&gt;
-    &lt;div class="card"&gt;
-      &lt;div class="lesson-tag"&gt;Akıllı Eşleştirici&lt;/div&gt;
-      &lt;h2 class="lesson-title"&gt;Kumaş – İğne – İplik Sihirbazı&lt;/h2&gt;
-      &lt;p class="lesson-desc"&gt;Seçtiğin kumaşa göre ideal kasnak, iğne numarası ve kat sayısını gör.&lt;/p&gt;
-      &lt;select id="fabricSelect" aria-label="Kumaş türü seçin"&gt;
-        &lt;option value="hambez"&gt;Ham Bez (Amerikan Bezi) — Başlangıç İdeali&lt;/option&gt;
-        &lt;option value="keten"&gt;Orta Ağırlıkta Keten Kumaş&lt;/option&gt;
-        &lt;option value="poplin"&gt;Pamuklu Poplin Dokuma&lt;/option&gt;
-      &lt;/select&gt;
-      &lt;div class="sim-tip" id="fabricRecommendation" style="margin-top:10px;"&gt;&lt;/div&gt;
-    &lt;/div&gt;
+  <!-- 3. MALZEME & İPLİK REHBERİ SEKMESİ -->
+  <section id="tab-materials" class="tab-panel">
+    <div class="card">
+      <div class="lesson-tag">Akıllı Eşleştirici</div>
+      <h2 class="lesson-title">Kumaş – İğne – İplik Sihirbazı</h2>
+      <p class="lesson-desc">Seçtiğin kumaşa göre ideal kasnak, iğne numarası ve kat sayısını gör.</p>
+      <select id="fabricSelect" aria-label="Kumaş türü seçin">
+        <option value="hambez">Ham Bez (Amerikan Bezi) — Başlangıç İdeali</option>
+        <option value="keten">Orta Ağırlıkta Keten Kumaş</option>
+        <option value="poplin">Pamuklu Poplin Dokuma</option>
+      </select>
+      <div class="sim-tip" id="fabricRecommendation" style="margin-top:10px;"></div>
+    </div>
 
-    &lt;div class="card"&gt;
-      &lt;div class="lesson-tag"&gt;DMC / Anchor Başlangıç Paleti&lt;/div&gt;
-      &lt;h2 class="lesson-title"&gt;İlk Kasnak İçin 4 Renkli Botanik Palet&lt;/h2&gt;
-      &lt;div class="swatch-row"&gt;
-        &lt;span class="swatch" style="background:#b85042;"&gt;DMC 350 • Mercan&lt;/span&gt;
-        &lt;span class="swatch" style="background:#4a6b53;"&gt;DMC 3346 • Yaprak Yeşili&lt;/span&gt;
-        &lt;span class="swatch" style="background:#d99b26;"&gt;DMC 726 • Güneş Sarısı&lt;/span&gt;
-        &lt;span class="swatch" style="background:#5c4738;"&gt;DMC 801 • Kahve Dal&lt;/span&gt;
-      &lt;/div&gt;
-    &lt;/div&gt;
+    <div class="card">
+      <div class="lesson-tag">DMC / Anchor Başlangıç Paleti</div>
+      <h2 class="lesson-title">İlk Kasnak İçin 4 Renkli Botanik Palet</h2>
+      <div class="swatch-row">
+        <span class="swatch" style="background:#b85042;">DMC 350 • Mercan</span>
+        <span class="swatch" style="background:#4a6b53;">DMC 3346 • Yaprak Yeşili</span>
+        <span class="swatch" style="background:#d99b26;">DMC 726 • Güneş Sarısı</span>
+        <span class="swatch" style="background:#5c4738;">DMC 801 • Kahve Dal</span>
+      </div>
+    </div>
 
-    &lt;div class="card"&gt;
-      &lt;div class="lesson-tag"&gt;Hazırlık Kontrol Listesi&lt;/div&gt;
-      &lt;h2 class="lesson-title"&gt;1. Hafta Başlangıç Çantası&lt;/h2&gt;
-      &lt;div id="checklistContainer"&gt;&lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/section&gt;
+    <div class="card">
+      <div class="lesson-tag">Hazırlık Kontrol Listesi</div>
+      <h2 class="lesson-title">1. Hafta Başlangıç Çantası</h2>
+      <div id="checklistContainer"></div>
+    </div>
+  </section>
 
-  &lt;!-- 4. PROJE ATÖLYESİ SEKMESİ --&gt;
-  &lt;section id="tab-projects" class="tab-panel"&gt;
-    &lt;div class="card"&gt;
-      &lt;div class="lesson-tag"&gt;4. Hafta Uygulama&lt;/div&gt;
-      &lt;h2 class="lesson-title"&gt;Mini Projeler ve Kişisel Günlük&lt;/h2&gt;
-      &lt;p class="lesson-desc"&gt;Tamamladığın projeleri ve kullandığın iplik/kumaş notlarını kaydet.&lt;/p&gt;
+  <!-- 4. PROJE ATÖLYESİ SEKMESİ -->
+  <section id="tab-projects" class="tab-panel">
+    <div class="card">
+      <div class="lesson-tag">4. Hafta Uygulama</div>
+      <h2 class="lesson-title">Mini Projeler ve Kişisel Günlük</h2>
+      <p class="lesson-desc">Tamamladığın projeleri ve kullandığın iplik/kumaş notlarını kaydet.</p>
 
-      &lt;div style="display:grid; gap:8px; margin-bottom:10px;"&gt;
-        &lt;input type="text" id="projName" placeholder="Proje adı (örn. Dikiş Örnekleyici Kasnağı)" /&gt;
-        &lt;input type="text" id="projColors" placeholder="Kullanılan DMC kodları (örn. 350, 3346, 726)" /&gt;
-        &lt;textarea id="projNote" rows="2" placeholder="Kumaş ve dikiş notların..."&gt;&lt;/textarea&gt;
-        &lt;button class="btn btn-primary" id="saveProjBtn"&gt;+ Proje Notu Ekle&lt;/button&gt;
-      &lt;/div&gt;
-    &lt;/div&gt;
-    &lt;div id="projectList"&gt;&lt;/div&gt;
-  &lt;/section&gt;
-&lt;/main&gt;
+      <div style="display:grid; gap:8px; margin-bottom:10px;">
+        <input type="text" id="projName" placeholder="Proje adı (örn. Dikiş Örnekleyici Kasnağı)" />
+        <input type="text" id="projColors" placeholder="Kullanılan DMC kodları (örn. 350, 3346, 726)" />
+        <textarea id="projNote" rows="2" placeholder="Kumaş ve dikiş notların..."></textarea>
+        <button class="btn btn-primary" id="saveProjBtn">+ Proje Notu Ekle</button>
+      </div>
+    </div>
+    <div id="projectList"></div>
+  </section>
+</main>
 
-&lt;nav class="bottom-nav" aria-label="Alt menü"&gt;
-  &lt;button class="nav-btn active" data-tab="lessons"&gt;
-    &lt;span class="nav-icon"&gt;📚&lt;/span&gt;
-    &lt;span&gt;Müfredat&lt;/span&gt;
-  &lt;/button&gt;
-  &lt;button class="nav-btn" data-tab="simulator"&gt;
-    &lt;span class="nav-icon"&gt;🪡&lt;/span&gt;
-    &lt;span&gt;Simülatör&lt;/span&gt;
-  &lt;/button&gt;
-  &lt;button class="nav-btn" data-tab="materials"&gt;
-    &lt;span class="nav-icon"&gt;🧵&lt;/span&gt;
-    &lt;span&gt;Malzemeler&lt;/span&gt;
-  &lt;/button&gt;
-  &lt;button class="nav-btn" data-tab="projects"&gt;
-    &lt;span class="nav-icon"&gt;🖼️&lt;/span&gt;
-    &lt;span&gt;Atölyem&lt;/span&gt;
-  &lt;/button&gt;
-&lt;/nav&gt;
+<nav class="bottom-nav" aria-label="Alt menü">
+  <button class="nav-btn active" data-tab="lessons">
+    <span class="nav-icon">📚</span>
+    <span>Müfredat</span>
+  </button>
+  <button class="nav-btn" data-tab="simulator">
+    <span class="nav-icon">🪡</span>
+    <span>Simülatör</span>
+  </button>
+  <button class="nav-btn" data-tab="materials">
+    <span class="nav-icon">🧵</span>
+    <span>Malzemeler</span>
+  </button>
+  <button class="nav-btn" data-tab="projects">
+    <span class="nav-icon">🖼️</span>
+    <span>Atölyem</span>
+  </button>
+</nav>
 
-&lt;script&gt;
+<script>
   const LESSONS = [
     {
       id: "w1-1", week: 1, tag: "1. Hafta • Ders 1",
@@ -604,9 +605,9 @@
   };
 
   const FABRIC_INFO = {
-    hambez: "&lt;strong&gt;Ham Bez (Amerikan Bezi):&lt;/strong&gt; 15–18 cm ahşap kasnak • &lt;strong&gt;İğne:&lt;/strong&gt; Crewel No. 5 veya 7 • &lt;strong&gt;İplik:&lt;/strong&gt; 2–3 kat muline. Dokusu belirgin olduğu için delik saymak çok kolaydır.",
-    keten: "&lt;strong&gt;Orta Ağırlıkta Keten:&lt;/strong&gt; 15 cm vidalı kasnak (iç halkayı pamuklu şeritle sarmanız önerilir) • &lt;strong&gt;İğne:&lt;/strong&gt; No. 7 • &lt;strong&gt;İplik:&lt;/strong&gt; 2 kat muline.",
-    poplin: "&lt;strong&gt;Pamuklu Poplin:&lt;/strong&gt; 15–18 cm kasnak • &lt;strong&gt;İğne:&lt;/strong&gt; No. 7 veya 8 • &lt;strong&gt;İplik:&lt;/strong&gt; 1–2 kat muline. İnce kontur ve yazı işleri için pürüzsüz yüzey sunar."
+    hambez: "<strong>Ham Bez (Amerikan Bezi):</strong> 15–18 cm ahşap kasnak • <strong>İğne:</strong> Crewel No. 5 veya 7 • <strong>İplik:</strong> 2–3 kat muline. Dokusu belirgin olduğu için delik saymak çok kolaydır.",
+    keten: "<strong>Orta Ağırlıkta Keten:</strong> 15 cm vidalı kasnak (iç halkayı pamuklu şeritle sarmanız önerilir) • <strong>İğne:</strong> No. 7 • <strong>İplik:</strong> 2 kat muline.",
+    poplin: "<strong>Pamuklu Poplin:</strong> 15–18 cm kasnak • <strong>İğne:</strong> No. 7 veya 8 • <strong>İplik:</strong> 1–2 kat muline. İnce kontur ve yazı işleri için pürüzsüz yüzey sunar."
   };
 
   // State with localStorage persistence
@@ -629,38 +630,38 @@
     document.getElementById("heroBar").style.width = pct + "%";
   }
 
-  // Render Weeks &amp; Lessons
+  // Render Weeks & Lessons
   function renderLessons() {
     const chips = document.getElementById("weekChips");
-    chips.innerHTML = [1, 2, 3, 4].map(w =&gt;
-      '&lt;button class="chip ' + (selectedWeek === w ? 'active' : '') + '" data-week="' + w + '"&gt;' + w + '. Hafta&lt;/button&gt;'
+    chips.innerHTML = [1, 2, 3, 4].map(w =>
+      '<button class="chip ' + (selectedWeek === w ? 'active' : '') + '" data-week="' + w + '">' + w + '. Hafta</button>'
     ).join("");
 
-    chips.querySelectorAll(".chip").forEach(btn =&gt; {
-      btn.onclick = () =&gt; { selectedWeek = Number(btn.dataset.week); renderLessons(); };
+    chips.querySelectorAll(".chip").forEach(btn => {
+      btn.onclick = () => { selectedWeek = Number(btn.dataset.week); renderLessons(); };
     });
 
     const container = document.getElementById("lessonContainer");
-    const filtered = LESSONS.filter(l =&gt; l.week === selectedWeek);
-    container.innerHTML = filtered.map(l =&gt; {
+    const filtered = LESSONS.filter(l => l.week === selectedWeek);
+    container.innerHTML = filtered.map(l => {
       const done = state.completedLessons.includes(l.id);
-      return '&lt;article class="card"&gt;' +
-        '&lt;div class="lesson-header"&gt;&lt;div&gt;' +
-        '&lt;div class="lesson-tag"&gt;' + l.tag + '&lt;/div&gt;' +
-        '&lt;h3 class="lesson-title"&gt;' + l.title + '&lt;/h3&gt;' +
-        '&lt;/div&gt;&lt;/div&gt;' +
-        '&lt;p class="lesson-desc"&gt;' + l.desc + '&lt;/p&gt;' +
-        '&lt;ol class="steps-list"&gt;' + l.steps.map(s =&gt; '&lt;li&gt;' + s + '&lt;/li&gt;').join("") + '&lt;/ol&gt;' +
-        '&lt;button class="btn ' + (done ? 'btn-done' : 'btn-primary') + '" data-lesson="' + l.id + '"&gt;' +
+      return '<article class="card">' +
+        '<div class="lesson-header"><div>' +
+        '<div class="lesson-tag">' + l.tag + '</div>' +
+        '<h3 class="lesson-title">' + l.title + '</h3>' +
+        '</div></div>' +
+        '<p class="lesson-desc">' + l.desc + '</p>' +
+        '<ol class="steps-list">' + l.steps.map(s => '<li>' + s + '</li>').join("") + '</ol>' +
+        '<button class="btn ' + (done ? 'btn-done' : 'btn-primary') + '" data-lesson="' + l.id + '">' +
         (done ? '✓ Ders Tamamlandı' : 'Dersi Tamamlandı Olarak İşaretle') +
-        '&lt;/button&gt;&lt;/article&gt;';
+        '</button></article>';
     }).join("");
 
-    container.querySelectorAll("[data-lesson]").forEach(btn =&gt; {
-      btn.onclick = () =&gt; {
+    container.querySelectorAll("[data-lesson]").forEach(btn => {
+      btn.onclick = () => {
         const id = btn.dataset.lesson;
         if (state.completedLessons.includes(id)) {
-          state.completedLessons = state.completedLessons.filter(x =&gt; x !== id);
+          state.completedLessons = state.completedLessons.filter(x => x !== id);
         } else {
           state.completedLessons.push(id);
         }
@@ -673,18 +674,18 @@
   // Checklist
   function renderChecklist() {
     const box = document.getElementById("checklistContainer");
-    box.innerHTML = CHECKLIST_ITEMS.map((item, idx) =&gt; {
+    box.innerHTML = CHECKLIST_ITEMS.map((item, idx) => {
       const checked = state.checkedItems.includes(idx);
-      return '&lt;label class="check-item ' + (checked ? 'checked' : '') + '"&gt;' +
-        '&lt;input type="checkbox" data-idx="' + idx + '" ' + (checked ? 'checked' : '') + ' /&gt;' +
-        '&lt;span&gt;' + item + '&lt;/span&gt;&lt;/label&gt;';
+      return '<label class="check-item ' + (checked ? 'checked' : '') + '">' +
+        '<input type="checkbox" data-idx="' + idx + '" ' + (checked ? 'checked' : '') + ' />' +
+        '<span>' + item + '</span></label>';
     }).join("");
 
-    box.querySelectorAll("input").forEach(inp =&gt; {
-      inp.onchange = () =&gt; {
+    box.querySelectorAll("input").forEach(inp => {
+      inp.onchange = () => {
         const idx = Number(inp.dataset.idx);
         if (inp.checked) state.checkedItems.push(idx);
-        else state.checkedItems = state.checkedItems.filter(x =&gt; x !== idx);
+        else state.checkedItems = state.checkedItems.filter(x => x !== idx);
         saveState();
         renderChecklist();
       };
@@ -701,16 +702,16 @@
   // Projects
   function renderProjects() {
     const list = document.getElementById("projectList");
-    list.innerHTML = state.projects.map((p, i) =&gt;
-      '&lt;div class="card"&gt;&lt;div class="lesson-header"&gt;' +
-      '&lt;div&gt;&lt;div class="lesson-tag"&gt;' + (p.colors || "Renk kodu eklenmedi") + '&lt;/div&gt;' +
-      '&lt;h3 class="lesson-title"&gt;' + p.name + '&lt;/h3&gt;&lt;/div&gt;' +
-      '&lt;button class="chip" data-del="' + i + '"&gt;Sil&lt;/button&gt;&lt;/div&gt;' +
-      '&lt;p class="lesson-desc" style="margin:0;"&gt;' + (p.note || "") + '&lt;/p&gt;&lt;/div&gt;'
+    list.innerHTML = state.projects.map((p, i) =>
+      '<div class="card"><div class="lesson-header">' +
+      '<div><div class="lesson-tag">' + (p.colors || "Renk kodu eklenmedi") + '</div>' +
+      '<h3 class="lesson-title">' + p.name + '</h3></div>' +
+      '<button class="chip" data-del="' + i + '">Sil</button></div>' +
+      '<p class="lesson-desc" style="margin:0;">' + (p.note || "") + '</p></div>'
     ).join("");
 
-    list.querySelectorAll("[data-del]").forEach(btn =&gt; {
-      btn.onclick = () =&gt; {
+    list.querySelectorAll("[data-del]").forEach(btn => {
+      btn.onclick = () => {
         state.projects.splice(Number(btn.dataset.del), 1);
         saveState();
         renderProjects();
@@ -718,7 +719,7 @@
     });
   }
 
-  document.getElementById("saveProjBtn").onclick = () =&gt; {
+  document.getElementById("saveProjBtn").onclick = () => {
     const name = document.getElementById("projName").value.trim();
     if (!name) return;
     state.projects.unshift({
@@ -746,21 +747,21 @@
   function drawSimulator() {
     const data = STITCH_DATA[stitchSelect.value];
     const total = data.isKnot ? data.points.length : data.pairs.length;
-    if (simStep &gt; total) simStep = total;
-    if (simStep &lt; 0) simStep = 0;
+    if (simStep > total) simStep = total;
+    if (simStep < 0) simStep = 0;
 
     ctx.clearRect(0, 0, 320, 320);
 
     // Fabric weave grid
     ctx.strokeStyle = "rgba(130, 110, 85, 0.14)";
     ctx.lineWidth = 1;
-    for (let i = 16; i &lt; 320; i += 16) {
+    for (let i = 16; i < 320; i += 16) {
       ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i, 320); ctx.stroke();
       ctx.beginPath(); ctx.moveTo(0, i); ctx.lineTo(320, i); ctx.stroke();
     }
 
     // Guide points
-    data.points.forEach(([x, y], idx) =&gt; {
+    data.points.forEach(([x, y], idx) => {
       ctx.fillStyle = "rgba(110, 98, 86, 0.45)";
       ctx.beginPath();
       ctx.arc(x, y, 3.5, 0, Math.PI * 2);
@@ -773,7 +774,7 @@
     ctx.lineCap = "round";
 
     if (data.isKnot) {
-      for (let i = 0; i &lt; simStep; i++) {
+      for (let i = 0; i < simStep; i++) {
         const [x, y] = data.points[i];
         ctx.beginPath();
         ctx.arc(x, y, 7, 0, Math.PI * 2);
@@ -784,7 +785,7 @@
       }
     } else {
       ctx.lineWidth = stitchSelect.value === "satin" ? 8 : 5;
-      for (let i = 0; i &lt; simStep; i++) {
+      for (let i = 0; i < simStep; i++) {
         const [a, b] = data.pairs[i];
         const [x1, y1] = data.points[a];
         const [x2, y2] = data.points[b];
@@ -815,7 +816,7 @@
 
     const tipIdx = Math.min(Math.max(simStep - 1, 0), data.tips.length - 1);
     document.getElementById("simInstruction").innerHTML =
-      "&lt;strong&gt;Adım " + simStep + " / " + total + " (" + data.name + "):&lt;/strong&gt; " + data.tips[tipIdx];
+      "<strong>Adım " + simStep + " / " + total + " (" + data.name + "):</strong> " + data.tips[tipIdx];
   }
 
   function togglePlay() {
@@ -825,36 +826,36 @@
     clearInterval(timer);
     if (playing) {
       const interval = speedSelect.value === "0.5" ? 1300 : 700;
-      timer = setInterval(() =&gt; {
+      timer = setInterval(() => {
         const data = STITCH_DATA[stitchSelect.value];
         const total = data.isKnot ? data.points.length : data.pairs.length;
-        simStep = simStep &gt;= total ? 1 : simStep + 1;
+        simStep = simStep >= total ? 1 : simStep + 1;
         drawSimulator();
       }, interval);
     }
   }
 
-  stitchSelect.onchange = () =&gt; { simStep = 1; drawSimulator(); };
-  speedSelect.onchange = () =&gt; { if (playing) { togglePlay(); togglePlay(); } };
+  stitchSelect.onchange = () => { simStep = 1; drawSimulator(); };
+  speedSelect.onchange = () => { if (playing) { togglePlay(); togglePlay(); } };
   document.getElementById("playPauseBtn").onclick = togglePlay;
-  document.getElementById("prevStepBtn").onclick = () =&gt; { simStep = Math.max(1, simStep - 1); drawSimulator(); };
-  document.getElementById("nextStepBtn").onclick = () =&gt; {
+  document.getElementById("prevStepBtn").onclick = () => { simStep = Math.max(1, simStep - 1); drawSimulator(); };
+  document.getElementById("nextStepBtn").onclick = () => {
     const data = STITCH_DATA[stitchSelect.value];
     const total = data.isKnot ? data.points.length : data.pairs.length;
     simStep = Math.min(total, simStep + 1);
     drawSimulator();
   };
-  document.getElementById("mirrorBtn").onclick = (e) =&gt; {
+  document.getElementById("mirrorBtn").onclick = (e) => {
     mirrored = !mirrored;
     canvas.classList.toggle("mirrored", mirrored);
     e.target.textContent = "🪞 Solak Modu (Aynala): " + (mirrored ? "Açık" : "Kapalı");
   };
 
   // Bottom Navigation
-  document.querySelectorAll(".nav-btn").forEach(btn =&gt; {
-    btn.onclick = () =&gt; {
-      document.querySelectorAll(".nav-btn").forEach(b =&gt; b.classList.remove("active"));
-      document.querySelectorAll(".tab-panel").forEach(p =&gt; p.classList.remove("active"));
+  document.querySelectorAll(".nav-btn").forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll(".nav-btn").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
       btn.classList.add("active");
       document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
     };
@@ -867,6 +868,6 @@
   updateFabric();
   renderProjects();
   drawSimulator();
-&lt;/script&gt;
-&lt;/body&gt;
-&lt;/html&gt;
+</script>
+</body>
+</html>
